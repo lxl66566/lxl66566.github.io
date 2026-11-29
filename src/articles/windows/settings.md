@@ -164,6 +164,7 @@ tag:
   - 开启 [ECN](https://en.wikipedia.org/wiki/Explicit_Congestion_Notification)：`netsh int tcp set global ecn=enabled`
 - 习惯设置：
   - 关闭所有系统提示音。_系统 - 声音 - 更多声音设置_
+  - 关闭动画效果：_辅助功能 - 视觉效果 - 动画效果_
   - 文件夹与文件改为单击。我个人不喜欢双击。
     - windows 的单击逻辑做的还是比 linux kde 好的，_悬浮选中_ 是单击逻辑中的重要组成部分。
   - _控制面板 - 时钟和区域 - 区域_ 中，将短日期调整为 `yyyyMMdd`。([我的习惯](../index.md))

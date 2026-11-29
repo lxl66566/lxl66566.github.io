@@ -75,11 +75,6 @@ export const projectGroups: ProjectGroup[] = [
         desc: 'blazing fast 的 disk usage tool，UI 抄的 dust',
       },
       {
-        name: 'zstdx',
-        url: 'https://github.com/lxl66566/zstdx',
-        desc: 'zstd 的 pure Rust 实现，性能直击 libzstd',
-      },
-      {
         name: 'absolute-press',
         url: 'https://github.com/lxl66566/absolute-press',
         desc: '本站使用的博客框架',
@@ -138,6 +133,11 @@ export const projectGroups: ProjectGroup[] = [
         name: 'sing-dae',
         url: 'https://github.com/lxl66566/sing-dae',
         desc: 'dae/sing-box 代理配置文件互转',
+      },
+      {
+        name: 'zstdx',
+        url: 'https://github.com/lxl66566/zstdx',
+        desc: 'zstd 的 pure Rust 实现，性能直击 libzstd',
       },
     ],
   },
