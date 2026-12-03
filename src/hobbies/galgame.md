@@ -147,6 +147,8 @@ LunaTranslator 使用心得：
 @@@ G 弦上的魔王
 
 - 魔王和博弈论眼镜男玩的折手指的游戏……我以为一开始就要把手指反向折断呢，拼忍耐力，原来不是啊。。而且还给一堆手指特写是干啥，笑死
+- 绑架案，男主表现得也太可疑了，尤其是从动机上考虑
+- 荣一有一个立绘的嘴巴是矩形，下面还画了两条延长线是何意味啊
 
 @@@ STEINSGATE
 
@@ -2197,7 +2199,6 @@ The key strength of Rance is that it makes our dicks cry while we cry. ([src](ht
 
 - 七ヶ音学園旅行部 03 & 04
 - 恋爱成双(フタマタ恋愛)
-- けもの道 ☆ ガーリッシュスクエア 1 2
 - D.C. 系列（1 重制
 - ~~ハミダシクリエイティブ凸~~
 - Yuri
@@ -2211,7 +2212,6 @@ The key strength of Rance is that it makes our dicks cry while we cry. ([src](ht
 - ソラコイ
 - 据传的剧情作：
   - 交响乐之雨？
-  - 石头门 （2026 重制）
   - 死月妖花
 - 探灵直播?
 - RE:D Cherish
@@ -2219,7 +2219,7 @@ The key strength of Rance is that it makes our dicks cry while we cry. ([src](ht
 - 星之梦
 - 八剱伝
 - 交汇协奏曲?
-- [RootDouble](https://t.me/erogamecloud/4350)
+- RootDouble
 - Unravel Trigger
 - スカイコード
 - 新宿葬命
@@ -2242,9 +2242,7 @@ The key strength of Rance is that it makes our dicks cry while we cry. ([src](ht
 - 献给神明般的你
 - 丸子与银河龙
 - 世纪末之诗
-- 鬼哭街
 - ディメンション凸ラバース!!
-- 飛べない蝶は夢を見る
 - ユリアリス
 - 咲夜叙-妖刀的约定-
 - とける風花とシロうさぎ

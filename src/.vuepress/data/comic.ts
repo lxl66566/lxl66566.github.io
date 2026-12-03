@@ -1247,5 +1247,6 @@ export default [
   { id: "683794", aScore: 8.5, bScore: 6.2, info: "#光之美少女 #4P #堕落", bak: "https://telegra.ph/C108-ビーメロクリシェ-サインこす-はなまる大搾精-名探偵プリキュア中国翻訳-09-22" },
   { id: "683780", aScore: 7.1, bScore: 9.4, info: "#青梅 #NTR #大叔 #视频", bak: "https://telegra.ph/飯食って寝る-あたげ-幼馴染のエロ動画生ハメ中出しはくっそシコれる中国翻訳-DL版-09-22" },
   { id: "683767", aScore: 7.6, bScore: 8, order: 2, info: "#蔚蓝档案 #海滩 #泳装 #loli #女上位", bak: "https://telegra.ph/C108-つくてん-円つくも-妃咲キ乱レ-弐-ブルーアーカイブ-中国翻訳-09-22" },
+  { id: "683898", aScore: 8.5, bScore: 8.8, info: "#兽耳 #兽尾 #醉酒", bak: "https://telegra.ph/FF47-こむぎばたけ-こむぎ-最推しケモ耳少女の性活日記-中国語-無修正-09-23" },
   // next: 4.22 - 11.1
 ] as ComicItemType[];
