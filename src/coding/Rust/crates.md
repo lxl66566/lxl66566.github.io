@@ -440,7 +440,7 @@ bincode：曾今是 binary serde 的 top1，但是已经不再维护了，貌似
 
 wincode：100% 兼容 bincode，并且性能还高。代价是不支持 serde，只能用 crate 自己提供的 `#[derive(SchemaWrite, SchemaRead)]`。虽然用起来体感跟 serde 比较像，但是不兼容就是不兼容。
 
-postcard：二进制体积有优化，数值小的整数会被压成 1Byte，对于寸 byte 寸金的物联网领域比较常用。但是非对齐的代价就是性能比 bincode/postcard 这种对齐格式要低。
+postcard：二进制体积有优化，数值小的整数会被压成 1Byte，对于寸 byte 寸金的物联网领域比较常用。但是非对齐的代价就是性能比 bincode/wincode 这种对齐格式要低，[[wincode-vs-postcard.md|具体低多少呢，Vec 序列化 postcard 比 wincode 慢 24~40 倍，反序列化慢 17 倍。字符串性能差不多]]。
 
 rkyv：零拷贝，性能突破天际！但是用起来也最麻烦。
 

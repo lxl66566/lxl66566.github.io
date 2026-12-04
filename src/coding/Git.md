@@ -91,6 +91,8 @@ Git 的配置是大小写不敏感的，官方文档和 cmd output 都经常大�
    git config --global merge.conflictstyle zdiff3  # 更智能的 diff 展示（只负责展示，不负责冲突检测）
    git config --global feature.manyFiles true      # 性能优化：启用一组 git 预设，可以减小仓库大小、加速 checkout
    git config --global core.fsmonitor true         # 性能优化：通过向 OS 注册一个 daemon，加速 git status/add
+   git config --global rerere.enabled true         # 记录解决冲突的历史；如果再解决类似的冲突可以自动重放，避免多次手动操作
+   git config --global rerere.autoupdate true      # 解决完自动添加到暂存区
    # 全局忽略
    printf "node_modules\n__pycache__\n*.exe\n*.o\n" > ~/.gitignore_g
    git config --global core.excludesfile ~/.gitignore_g
