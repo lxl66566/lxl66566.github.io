@@ -1248,5 +1248,12 @@ export default [
   { id: "683780", aScore: 7.1, bScore: 9.4, info: "#青梅 #NTR #大叔 #视频", bak: "https://telegra.ph/飯食って寝る-あたげ-幼馴染のエロ動画生ハメ中出しはくっそシコれる中国翻訳-DL版-09-22" },
   { id: "683767", aScore: 7.6, bScore: 8, order: 2, info: "#蔚蓝档案 #海滩 #泳装 #loli #女上位", bak: "https://telegra.ph/C108-つくてん-円つくも-妃咲キ乱レ-弐-ブルーアーカイブ-中国翻訳-09-22" },
   { id: "683898", aScore: 8.5, bScore: 8.8, info: "#兽耳 #兽尾 #醉酒", bak: "https://telegra.ph/FF47-こむぎばたけ-こむぎ-最推しケモ耳少女の性活日記-中国語-無修正-09-23" },
+  { id: "685617", aScore: 8.2, bScore: 8.9, info: "#兽角 #兽尾 #醉酒 #恶魔 #凌辱 #束缚 #强制高潮", bak: "https://telegra.ph/ぱめこやん-HA-異種族少女屈辱に喘がされ服従奴隷に堕ちる-中国翻訳-DL版-09-30" },
+  { id: "685553", aScore: 6.5, bScore: 8, info: "#胁迫 #强制性交 #NTR #性玩具 #多P #束缚", bak: "https://telegra.ph/久井避航-優しくて健気な女の子が理不尽に不良たちのおもちゃにされる本-中国翻訳-10-01" },
+  { id: "685552", aScore: 6.5, bScore: 8.1, order: 1, info: "#强制性交 #NTR #多P #不良", bak: "https://telegra.ph/久井避航-優しくて健気な女の子がデート中に不良に絡まれて幸福な日常から転落する本-中国翻訳-10-03" },
+  { id: "685554", aScore: 9, bScore: 7.2, order: 2, info: "#胁迫 #NTR #不良", bak: "https://telegra.ph/久井避航-優しくて健気な女の子が不良たちの惨酷に心を折られる本前編-中国翻訳-10-03" },
+  { id: "686377", aScore: 6.3, bScore: 7.2, info: "#兄妹 #温泉 #天真", bak: "https://telegra.ph/こしのすずなちゃんの湯けむり大作戦COMIC-LO-2026年10月号-中国翻訳-10-02-3" },
+  { id: "685937", aScore: 6.7, bScore: 9, info: "#女仆 #NTR #合集 #正太 #多P", bak: "https://telegra.ph/Marked-two-スガヒデオ-Marked-girls-Origin-Collection-Vol4-中国翻訳-DL版-10-01-3" },
+  { id: "685871", aScore: 8, bScore: 5.3, info: "#蔚蓝档案 #纯爱", bak: "https://telegra.ph/ミライハキレイニ-ヲダエ-ユズカヲル-ブルーアーカイブ-中国翻訳-DL版-10-01" },
   // next: 4.22 - 11.1
 ] as ComicItemType[];
