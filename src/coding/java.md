@@ -440,12 +440,19 @@ gradle 的配置还是很重要的，好的配置可以大幅加速编译、避�
    org.gradle.jvmargs=-Xmx4g -XX:+HeapDumpOnOutOfMemoryError -XX:+UseG1GC
    org.gradle.caching=true
    org.gradle.parallel=true
-   org.gradle.configuration-cache=true
-   org.gradle.configuration-cache.parallel=true
    org.gradle.vfs.watch=true
-   org.gradle.configureondemand=true
+   systemProp.http.proxyHost=127.0.0.1
+   systemProp.http.proxyPort=10450
+   systemProp.https.proxyHost=127.0.0.1
+   systemProp.https.proxyPort=10450
+   systemProp.http.nonProxyHosts=localhost|127.0.0.1
+   systemProp.https.nonProxyHosts=localhost|127.0.0.1
+   org.gradle.configureondemand=false
+   org.gradle.configuration-cache=true
+   org.gradle.configuration-cache.parallel=false
    ```
 2. 平常跑的时候就直接用 gradle xxx，不要带其他参数。不要用 `--no-daemon`，那个很慢。
+3. gradle 的全局配置在 `~/.gradle/gradle.properties`，并且是**全局配置覆盖项目配置**，因此可以放心使用自己的配置。
 
 #### 杂
 

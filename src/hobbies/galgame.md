@@ -2255,6 +2255,13 @@ The key strength of Rance is that it makes our dicks cry while we cry. ([src](ht
 - 十三機兵防衛圈（等待移植）
 - FORTUNE×WORLD～僕らがゲームを作る理由～
 - ARIA BLUE I.夏音
+- 2026 年度
+  - 灾厄之人
+  - 王様恋愛
+  - 冲破万里晴空之上
+  - 久我山栞の死様手帖
+  - 两万分之一的雨滴
+  - マガルミナ
 
 以及其他作品（可参考 <https://gal-sedai.deno.dev/>）。
 

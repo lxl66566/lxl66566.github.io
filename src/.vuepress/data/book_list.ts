@@ -3,6 +3,20 @@ import type { BookItemInputType } from "../definition/book_type.js";
 
 const original_list: BookItemInputType[] = [
   {
+    name: "魔女博客",
+    author: "魔女くるる",
+    use_time: "2h20min",
+    h_level: HLevel.NONE,
+    url: "https://github.com/Jackey-Marine/Mahjong-B2D/blob/main/魔女blog（相对完整版）.pdf",
+    tags: {
+      study: true
+    },
+    duration: {
+      start: "2026-12-07",
+      end: "2026-12-09"
+    },
+  },
+  {
     name: "异常生物见闻录",
     author: "远瞳",
     duration: {
