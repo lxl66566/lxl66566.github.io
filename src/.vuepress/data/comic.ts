@@ -1255,5 +1255,7 @@ export default [
   { id: "686377", aScore: 6.3, bScore: 7.2, info: "#兄妹 #温泉 #天真", bak: "https://telegra.ph/こしのすずなちゃんの湯けむり大作戦COMIC-LO-2026年10月号-中国翻訳-10-02-3" },
   { id: "685937", aScore: 6.7, bScore: 9, info: "#女仆 #NTR #合集 #正太 #多P", bak: "https://telegra.ph/Marked-two-スガヒデオ-Marked-girls-Origin-Collection-Vol4-中国翻訳-DL版-10-01-3" },
   { id: "685871", aScore: 8, bScore: 5.3, info: "#蔚蓝档案 #纯爱", bak: "https://telegra.ph/ミライハキレイニ-ヲダエ-ユズカヲル-ブルーアーカイブ-中国翻訳-DL版-10-01" },
+  { id: "703214", aScore: 8, bScore: 7, info: "#虚拟主播 #电车 #援交 #巨乳 #cos #猫耳" },
+  { id: "702765", aScore: 7.9, bScore: 7.3, info: "#师生 #纯爱" },
   // next: 4.22 - 11.1
 ] as ComicItemType[];
