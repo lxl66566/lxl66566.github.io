@@ -334,7 +334,6 @@ oh-my-pi 东西太多，而且有些功能例如 memory 我确实不需要。所
 
 - 我比较偏向极简主义，挺喜欢 pi 的哲学。
 - 默认展开 agnet 思考过程。
-- `npm:pi-subagents` 挺好用的，做了主 agent 和 subagent 的交互，主 agent 可以根据 subagent 的反馈作出决策。比较适合 team。
 
 ### 坑点/吐槽
 
@@ -402,6 +401,7 @@ oh-my-pi 东西太多，而且有些功能例如 memory 我确实不需要。所
   - 默认 subagent 有 30min 超时，对我来说有点短了。不过可以[全局调整](https://github.com/nicobailon/pi-subagents/blob/d44b514e/docs/configuration.md?plain=1#L268-L274)。
   - 当我对某个 subagent 点击 enter 的时候会报错 `No inspector plugin is available. Start a supported inspector host, or use inspector.command for a standalone command.` 那么文档呢，如果我就是要 inspect，你告诉我到底要安装什么 plugin 啊。
   - subagents 种类太多太杂，我日常其实只用 async worker，其他的都不用。
+  - subagents 有个内置 worktree 功能，但是遇到主目录 dirty（有未提交变更）就会让 spawn subagent 失败。我觉得也是一坨，首先这个功能根本没必要，AI 自己又不是不会用 worktree；其次就是失败机制也是过度操心，跟没读就不能编辑是一个逻辑。我非常反感这种逻辑。
 - `npm:pi-web-access` 这个也是狗屎，如果你的 pi 设置了 `"npmCommand": ["pnpm"]` 则这个插件根本启动不了。这个插件[早期还有 path traversal 安全问题](https://github.com/nicobailon/pi-web-access/security/advisories/GHSA-8phw-6qw6-xhq6)。
   - 目前我还没有找到一个比较好用的 web search 工具——很多工具需要其他 AI 的 API，并且 vibe 到飞起和致死量 emoji 让我感觉到生理不适；还有基于 [searxng](https://github.com/searxng/searxng/) 的 [websearch 工具](https://github.com/Youpen-y/web-search)，但是 searxng 本身也非常一般，庞大臃肿，要 uWSGI，甚至没有提供 Windows installation。
 - pi-lens 会自动修改你的代码，自动执行 fmt + fix，但是很多时候我并不希望这种行为（比如 lsp 才不会管你的兼容性和 MSRV、PR 最小化原则；而且 rust clippy 的 auto fix 可不一定是无害的），该行为也会让 AI 困惑、怀疑人生。我用了一阵[被坑了](https://t.me/absxsgroup/11865)，于是就干掉了。
