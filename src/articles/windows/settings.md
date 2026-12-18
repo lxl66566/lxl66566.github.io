@@ -227,6 +227,9 @@ tag:
 - 关闭睿频：这个主要看你的使用场景。首先台式机是不需要关的，只有笔记本需要考虑；其次，如果你需要打游戏，需要性能，这个也别关。只有在办公机器、且散热较差的机器上可以考虑关闭睿频。_控制面板 -> 更改计划设置 -> 更改高级电源设置 -> 处理器电源管理 -> 最大处理器状态_，把 100% 改成 99%。
 - 环境变量（主要是我的个人习惯）：
   1. `XDG_CONFIG_HOME` 设为你的 `~/.config` 的完整路径。
+- 还原点：如果你在稳定性要求高的电脑上折腾，希望开启系统还原点的创建，这里又会遇到一些坑。微软默认会每周或者每次安装 msi 的时候自动创建还原点，但是这个过程无法控制 CPU 占用率，经常会把 CPU 跑到 100% 让你的电脑卡死一段时间。需要进行以下处理：
+  - 以管理员执行 `Disable-ScheduledTask -TaskName SR -TaskPath "\Microsoft\Windows\SystemRestore\"`
+  - 如果你还安装了 Office，则[[office-update|这货在后台的自动更新也会产生还原点]]。需要 `reg add "HKLM\SOFTWARE\Policies\Microsoft\Office\ClickToRun\Configuration" /v UpdatesEnabled /t REG_SZ /d false /f` 禁用。
 
 ### 旧设置项
 
