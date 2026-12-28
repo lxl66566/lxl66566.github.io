@@ -127,6 +127,7 @@ tag:
   3. 任务计划程序关闭：_Microsoft > Windows > WindowsUpdate > 禁用 Scheduled Start_
   - 既然无需经常更新，那就[关闭传递优化](https://blog.51cto.com/u_13464709/2057007)，并且用 _磁盘清理_ 清一下这位占用的空间。
     - 貌似最新 win11 设置里已经无法彻底关闭传递优化，而只能对其设置限额。
+  - 既然无需更新，那么可以关闭 _清单和兼容性评估服务_（在 service.msc 里搜索并关闭即可）。这个玩意会定期在后台查你电脑上安装了哪些软件、驱动和硬件，会消耗大量 CPU 和 IO（一天给我跑了 200G 的读取），还有遥测。
 
 [^3]: _Windows11 轻松设置工具_ 里的禁用 UAC 并不是彻底禁用，只是取消了弹窗；但是如果修改注册表 (`[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System] "EnableLUA"=dword:00000000` 然后重启) 彻底禁用，又会让你的 shell 和运行都默认以管理员身份进行，会导致很多问题，我更不能接受。因此还是别想着彻底禁用吧。
 

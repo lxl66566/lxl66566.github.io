@@ -334,6 +334,7 @@ oh-my-pi 东西太多，而且有些功能例如 memory 我确实不需要。所
 
 - 我比较偏向极简主义，挺喜欢 pi 的哲学。
 - 默认展开 agnet 思考过程。
+- pi 的 tree 功能让你能够**真正控制**自己的 session：你可以回退到任意一个工具调用或者正文输出（最细的粒度），然后 fork，最终的 session 其实就是一棵 tree。据我所知没有任何其他 agent 可以达到这种自由度。
 
 ### 坑点/吐槽
 
@@ -463,6 +464,9 @@ oh-my-pi 东西太多，而且有些功能例如 memory 我确实不需要。所
 
 - 不要直接在 deepseek harness 官网下载 desktop 版本。。。desktop 非常难用，而且数据跟 cli/web 版本不互通，切换还有成本。请直接使用 `pnpm install -g @deepseek-ai/dsh`，然后跑 `dsh web` 打开 web 端。
 - 需要安装「[插件市场](https://github.com/dsh-market/dsh-market)」，这玩意本身也是个插件：dshmarket
+- **请使用极简模式！** 一大堆复杂工具只会拉低模型性能，并且诱导模型过度思考（不限于 deepseek，glm 也会）。但是由于过于极简，还需要进行一些修改以符合我的习惯：
+  - 启用 read / write / edit 工具，并且禁用 applyPatch 工具（见下文）
+  - 启用 dsh-agent-instructions，可以自动注入项目下的 AGENTS.md
 
 吐槽：
 
@@ -470,8 +474,14 @@ oh-my-pi 东西太多，而且有些功能例如 memory 我确实不需要。所
 - 不支持远程连接，并且看起来也没有好用的远程连接插件。
   - 有个一眼 vibe 出来的 dsh-ssh 感觉还不如我的 [shell-proxy](https://github.com/lxl66566/shell-proxy)。
 - ~~本来我看设置里有 _工作步骤展示 - 选择希望看到多少工具调用细节_ 的时候我还以为他们真的在为开发者着想，结果发现开 subagent 的时候连 subagent 的内容和 context 都看不了，无语了。~~ 是没找到位置。subagent 详情要点顶部标题栏那里看，而不是当前主要区域里。
-- _读工具会截断超过 2000 字符的单行，而这些文档原本就有大量超长行，B、C 第一轮因此丢了部分行尾内容，A 的 status/todo/ffi/workflow 也受影响。_ 这是主 agent 的报告，我在想为啥这些工具总是喜欢偷偷搞一些限制又不告诉用户。。
 - _设置 - 内置插件_ 里展示已停用，但是也没说怎么启用、停用的原因是什么（只有一部分有说停用条件，例如 bash 工具）。UX 稀烂。
+- fork 就是一坨狗屎，steer 之后没法 fork、手动打断之后没法 fork、遇到错误没法 fork。
+- dsh 不会自动注入 `~/.agents/AGENTS.md`，需要自己写个插件注入。
+
+工具相关：
+
+- _读工具会截断超过 2000 字符的单行，而这些文档原本就有大量超长行，B、C 第一轮因此丢了部分行尾内容，A 的 status/todo/ffi/workflow 也受影响。_ 这是主 agent 的报告，我在想为啥这些工具总是喜欢偷偷搞一些限制又不告诉用户。。
+- applyPatch 简直就不像是给模型用的工具，功能多，坑点也多。本来 apply_patch 名称就容易和 unified diff 混，然后语法还不兼容，特别是 `@@` 相关的坑可太多了，给 LLM 的 prompt 里也没有说清楚导致 LLM 一直踩坑。。 我一直崇尚极简，这种狗屎一般的复杂工具只会拉低大模型的水平。
 
 插件相关：
 
