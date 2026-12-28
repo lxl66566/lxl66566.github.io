@@ -104,6 +104,18 @@ ColorOS：
 2. 连接手机并[开启 ADB 调试](./adb.md)。
 3. 禁用包：`adb shell pm disable-user com.miui.hybrid`，也可以直接卸载，详情参考 [ADB](./adb.md)
 
+#### 禁用反诈
+
+2026 末期兴起了一波禁用手机反诈组件的热潮。
+
+::: tabs
+
+@tab 一加
+
+电信组件 CTAutoRegist：`com.oppo.ctautoregist`
+
+:::
+
 ## external
 
 1. [小米平板 5 Pro 刷入 GSI Android 教程](https://dev.moe/2716)
