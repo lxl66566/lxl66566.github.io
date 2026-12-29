@@ -467,6 +467,7 @@ oh-my-pi 东西太多，而且有些功能例如 memory 我确实不需要。所
 - **请使用极简模式！** 一大堆复杂工具只会拉低模型性能，并且诱导模型过度思考（不限于 deepseek，glm 也会）。但是由于过于极简，还需要进行一些修改以符合我的习惯：
   - 启用 read / write / edit 工具，并且禁用 applyPatch 工具（见下文）
   - 启用 dsh-agent-instructions，可以自动注入项目下的 AGENTS.md
+  - 启用 `@deepseek-ai/dsh-skill-filesystem`（扫描 skill）和 `@deepseek-ai/dsh-skill`（注入 skill）
 
 吐槽：
 
@@ -477,6 +478,7 @@ oh-my-pi 东西太多，而且有些功能例如 memory 我确实不需要。所
 - _设置 - 内置插件_ 里展示已停用，但是也没说怎么启用、停用的原因是什么（只有一部分有说停用条件，例如 bash 工具）。UX 稀烂。
 - fork 就是一坨狗屎，steer 之后没法 fork、手动打断之后没法 fork、遇到错误没法 fork。
 - dsh 不会自动注入 `~/.agents/AGENTS.md`，需要自己写个插件注入。
+- 不支持打开某个盘符根目录作为 workspace。。因为会执行 mkdir，而 `mkdir Z:/` 是不允许的。。。被无语住了
 
 工具相关：
 

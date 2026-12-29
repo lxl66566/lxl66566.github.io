@@ -1257,8 +1257,8 @@ export default [
   { id: "685871", aScore: 8, bScore: 5.3, info: "#蔚蓝档案 #纯爱", bak: "https://telegra.ph/ミライハキレイニ-ヲダエ-ユズカヲル-ブルーアーカイブ-中国翻訳-DL版-10-01" },
   { id: "703214", aScore: 8, bScore: 7, info: "#虚拟主播 #电车 #援交 #巨乳 #cos #猫耳" },
   { id: "702765", aScore: 7.9, bScore: 7.3, info: "#师生 #纯爱" },
-  { id: "585268", aScore: 8, bScore: 7.1, info: "#蔚蓝档案 #浴室 #隐蔽性交 #防晒 #泳装", bak: "https://telegra.ph/%E3%81%9E%E3%82%93%E3%81%B3%E3%81%A8%E6%84%89%E5%BF%AB%E3%81%AA%E4%BB%B2%E9%96%93%E3%81%9F%E3%81%A1-%E3%81%99%E3%83%BC%E3%81%B1%E3%83%BC%E3%81%9E%E3%82%93%E3%81%B3-%E5%85%88%E7%94%9F%E3%81%AE%E3%83%90%E3%82%AB%E3%83%98%E3%83%B3%E3%82%BF%E3%82%A4%E3%82%82%E3%81%86%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84-%E3%83%96%E3%83%AB%E3%83%BC%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96-%E4%B8%AD%E5%9B%BD%E7%BF%BB%E8%A8%B3-%E7%84%A1%E4%BF%AE%E6%AD%A3-DL%E7%89%88-10-04" },
-  { id: "687045", aScore: 9, bScore: 8.6, info: "#雌小鬼 #女王 #凌辱 #群P #ねこ大福", bak: "https://telegra.ph/%E3%81%AD%E3%81%93%E5%A4%A7%E7%A6%8F-%E3%81%AD%E3%81%93%E3%81%AE%E3%81%97%E3%82%8D-%E5%A0%95%E3%81%A1%E3%81%9F%E7%8E%8B%E3%81%AB%E3%82%8F%E3%81%8B%E3%82%89%E3%81%9B%E3%82%92-%E9%A0%98%E5%9B%BD%E3%81%A4%E3%81%8B%E3%81%95-%E4%B8%AD%E5%9B%BD%E7%BF%BB%E8%A8%B3-DL%E7%89%88-10-06" },
-  { id: "687591", aScore: 8.2, bScore: 7.9, info: "#蔚蓝档案 #cos #兽耳", bak: "https://telegra.ph/C107-Kuroliu-%E3%83%9B%E3%82%B7%E3%83%8E%E3%81%AF%E7%8C%AB%E3%81%AB%E3%81%AA%E3%82%8B-%E3%83%96%E3%83%AB%E3%83%BC%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96-%E4%B8%AD%E5%9B%BD%E7%BF%BB%E8%A8%B3-10-07" },
+  { id: "585268", aScore: 8, bScore: 7.1, info: "#蔚蓝档案 #浴室 #隐蔽性交 #防晒 #泳装", bak: "https://telegra.ph/ぞんびと愉快な仲間たち-すーぱーぞんび-先生のバカヘンタイもう知らない-ブルーアーカイブ-中国翻訳-無修正-DL版-10-04" },
+  { id: "687045", aScore: 9, bScore: 8.6, info: "#雌小鬼 #女王 #凌辱 #群P #ねこ大福", bak: "https://telegra.ph/ねこ大福-ねこのしろ-堕ちた王にわからせを-領国つかさ-中国翻訳-DL版-10-06" },
+  { id: "687591", aScore: 8.2, bScore: 7.9, info: "#蔚蓝档案 #cos #兽耳", bak: "https://telegra.ph/C107-Kuroliu-ホシノは猫になる-ブルーアーカイブ-中国翻訳-10-07" },
   // next: 4.22 - 11.1
 ] as ComicItemType[];
