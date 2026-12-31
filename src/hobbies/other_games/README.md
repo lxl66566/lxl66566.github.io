@@ -14,6 +14,7 @@ category:
 
 1. [CS:GO](./csgo.md)
 2. [明日方舟](./arknights.md)
+3. [雀魂](./mahjong.md)
 
 我曾经打过的、没写在博客任何其他板块的：
 
@@ -40,7 +41,6 @@ category:
 - Patrick's parabox
 - 取景器 Viewfinder
 - 茧 COCOON
-- 丝之歌
 
 ## 桌游
 

@@ -30,10 +30,12 @@ tag:
 | rand / smallrand | 随机数，后者更适合用于 no_std |
 | parking_lot | 一个解锁分配更公平的、没有 poison 的互斥锁 |
 | enum_dispatch | 如果一个 tagged enum 的每个 variant 都实现了某个 trait，那么此 enum 本身可以直接实现这个 trait。（trait 不可携带 type） |
-| walkdir / ignore | 递归访问文件系统。如果你要处理 gitignore 请用后者 |
+| walkdir / ignore | 递归访问文件系统。如果你要处理 gitignore 请用后者。作者都是烧寿司[^burntsushi]，ignore 是基于 walkdir 加的 feature |
+| ratatui | 几乎成为 TUI 标准 |
+
+[^burntsushi]: 严格来说是 **烧过的寿司**，[BurntSushi](https://github.com/burntsushi)
 
 [^5]: ~~为避免傻逼 openssl 造成的影响，一般建议起手 `reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls", "http2", "charset", "system-proxy"] }`。~~ reqwest 从 0.13 起已经将 default ssl 后端切到了 rustls，不需要再手动搞了，好事
-
 ## 推荐
 
 另外一些库则是我用过然后觉得好用。
@@ -53,7 +55,6 @@ tag:
 | inquire | 用户命令行交互 |
 | samply | profiler (support flamegraph, [tutorial video](https://www.youtube.com/watch?v=M_EniM_IfnQ&t=210s)) |
 | binrw | 二进制内容的序列化 / 反序列化 [src](https://www.zhihu.com/question/604594191/answer/3121708902) |
-| terminal-menu | 一个 TUI 终端选择器，小巧又好用 |
 | ustr | 全局去重的 `&'static str` 池，详见 [字符串进阶](#字符串进阶) |
 | flexi_logger | 如果你想在 log crate 下使用一些高级收集特性，可以尝试它，用着非常舒适，而且我想要的功能，rolling、compress、batch 等都是开箱即用。这是一个[我如何使用它的样例](https://github.com/lxl66566/GalgameManager/blob/23a0d0318cc29433de9b0292b353b054731b27fa/src-tauri/src/logging.rs)。 |
 
@@ -469,3 +470,9 @@ let archive = NamedArchive::load(include_dir!("assets/SoundTouch"));
 其他玩意：
 
 - include-flate：比较老牌，这个最初是只嵌入 Deflate，后面也支持了 zstd；但是 level 只有默认，zstd 默认 level 是 3，对嵌入二进制肯定不够用。
+
+### TUI selector
+
+在前 AI 时代我一直用的是 terminal-menu，当时感觉挺好用的。然而用了一阵子也暴露出多个问题，比如中文场景下字符宽度没有适配、Ctrl+C 原生不支持要自己实现、不够灵活等。
+
+现在推荐所有人都直接用 ratatui 写一个，也没多麻烦。
